@@ -62,6 +62,10 @@ En güncel kararlı APK dosyasını güvenle indirmek için aşağıdaki bağlan
 - Uygulama içinde hiçbir reklam, izleyici veya veri toplama modülü bulunmaz. Kişisel verileriniz tamamen cihazınızda kalır.
 - 
 indir = https://github.com/lpconsole/lp-music/releases/download/v1.7.5/app-release.apk
+
+indir -> [https://github.com/lpconsole/lp-music/releases/download/latest/app-release.apk
+](https://github.com/lpconsole/lp-music/releases/latest/download/app-release.apk)
+
 ---
 
 ## 🚀 Proje Durumu
