@@ -60,7 +60,8 @@ En güncel kararlı APK dosyasını güvenle indirmek için aşağıdaki bağlan
 
 - LP Music, müziklerinizi listelemek için sadece gerekli olan temel yerel medya erişim izinlerini talep eder.
 - Uygulama içinde hiçbir reklam, izleyici veya veri toplama modülü bulunmaz. Kişisel verileriniz tamamen cihazınızda kalır.
-
+- 
+indir = https://github.com/lpconsole/lp-music/releases/download/v1.7.5/app-release.apk
 ---
 
 ## 🚀 Proje Durumu
